@@ -1,4 +1,4 @@
-**For setting up the database you need to follow the below mentioned steps sequentially.**
+_**For setting up the database you need to follow the below mentioned steps sequentially.**_
 
 # Step 1 
 * Download MySQL Installer using this [link](http://dev.mysql.com/downloads/installer/).
