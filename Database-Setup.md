@@ -1,4 +1,4 @@
-For setting up the database you need to follow the below mentioned steps sequentially.
+**For setting up the database you need to follow the below mentioned steps sequentially.**
 
 # Step 1 
 * Download MySQL Installer using this [link](http://dev.mysql.com/downloads/installer/).
@@ -10,7 +10,4 @@ For setting up the database you need to follow the below mentioned steps sequent
 
 # Step 3
 * Finally update the *application.properties* file of the project with appropriate database credentials.
-* For example
-   spring.datasource.url = {Hostname}
-   spring.datasource.username = {Username}
-   spring.datasource.password = {Password}
+
