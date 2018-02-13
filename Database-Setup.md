@@ -1,7 +1,6 @@
 **For setting up the database you need to follow the below mentioned steps sequentially.**
 
-## Step 1 
-***
+# Step 1 
 * Download MySQL Installer using this [link](http://dev.mysql.com/downloads/installer/).
 * Follow the step by step procedure mentioned [here](http://www.mysqltutorial.org/install-mysql/) (alternatively you can also visit the official [documentation](https://dev.mysql.com/doc/refman/5.7/en/windows-installation.html) for the installation procedure).
 
