@@ -5,7 +5,10 @@
 
 # Step 2 
 * Once the installation is completed, Let us setup the Docker environment. 
-* But first, Run docker --version and ensure that you have a supported version of Docker.
+* But first, ensure that you have a supported version of Docker by running 
+```
+$ docker --version
+```
 * You can test your docker installation, by pulling a hello-world image from Docker cloud, and running it. You can do this using
 ```
 docker run hello-world
@@ -34,7 +37,7 @@ $ docker image ls
 ```
 $ docker login
 ```
-*Now, put it all together to tag the image. Run docker tag image with your username, repository, and tag names so that the image uploads to your desired destination. The syntax of the command is:
+* Now, put it all together to tag the image. Run docker tag image with your username, repository, and tag names so that the image uploads to your desired destination. The syntax of the command is:
 ```
 $ docker tag image username/repository:tag
 ```
@@ -47,4 +50,3 @@ $ docker push username/repository:tag
 $ docker run -p –rm 8080:8080 username/repository:tag
 ```
 Note: It may encounter errors, if the database is not setup correctly.
-
