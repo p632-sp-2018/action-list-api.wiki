@@ -48,7 +48,7 @@
 ```
 * You can try running your image using
 ```
-  $ docker run -p –rm 8080:8080 username/repository:tag
+  $ docker run -p --rm 8080:8080 username/repository:tag
 ```
   Note: It may encounter errors, if the database is not setup correctly.
 
