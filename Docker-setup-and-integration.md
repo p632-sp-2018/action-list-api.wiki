@@ -11,11 +11,11 @@ $ docker --version
 ```
 * You can test your docker installation, by pulling a hello-world image from Docker cloud, and running it. You can do this using
 ```
-docker run hello-world
+$ docker run hello-world
 ```
 * check your image list, to see hello-world image by using 
 ```
-docker image ls
+$ docker image ls
 ```
 
 # Step 3
