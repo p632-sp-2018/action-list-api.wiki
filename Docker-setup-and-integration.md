@@ -74,16 +74,15 @@
   Creating service servicename_app
 ```
 * Here's what it means:
-  * It creates a network named servicename_default, where it will link the database with the app. In earlier versions, this could have been done using --link but it is deprecated now, so we use a network.
-  Note: This is an overlay network, and you can configure the network in the docker-stack.yml file. However, it is not needed in our application as of now.
+  * It creates a network named servicename_default, where it will link the database with the app. In earlier versions of Docker, this could have been done using --link but it is deprecated now, so we use a network.
+  
+Note: This is an overlay network, and you can configure the network in the docker-stack.yml file. However, it is not needed in our application as of now.
   * It creates a service for database.
   * It creates a service for running your app, using the image you have built.
 * You can view the list of services using
 ```
   $ docker stack services servicename
-```
-                or
-```
+    or 
   $ docker service ls
 ``` 
 * Your app should be up and running in few minutes, as the spring boot app is getting loaded in the background. You can access your app, on the ports you have defined.
