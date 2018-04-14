@@ -57,6 +57,7 @@
   Configuring Mysql as a service, and using it with your Spring Boot application.
 * Write the docker-stack.yml or docker-compose.yml file
 * Make sure, to include the Docker image, you have built and pushed to your Docker repository. It can be accessed using the same format i.e. username/repository.tag
+* If you are using the already built image, you should include one7/actionapi:v4 in your docker-stack.yml
 * Now make your current node a swarm manager, by using the following Docker Command
 ```
   $ docker swarm init
@@ -81,7 +82,7 @@
 ```
   $ docker stack services servicename
 ```
-  or
+                or
 ```
   $ docker service ls
 ``` 
@@ -90,4 +91,4 @@
 ```
   $ docker stack rm servicename
 ```
-* For more detailed tutorials, you can visit [the official documentation](https://docs.docker.com/get-started/)
+* For more detailed tutorials, you can visit [the official documentation](https://docs.docker.com/get-started/).
