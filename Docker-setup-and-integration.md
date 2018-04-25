@@ -52,7 +52,7 @@
 ```
   Note: It may encounter errors, if the database is not setup correctly.
 
-* Whenever, you update your Application, do follow the above mentioned steps that is first you build the docker image to get it updated. Then you push it to your docker repository, but remember to use a different tag than before. You can use a version tag like v1, v2, v3 and so on to simplify the versioning process. 
+* Whenever you update your application, do follow the above mentioned steps again to update your docker image. Remember to use a different tag than before. You can use a version tag like v1 and increment it to simplify the versioning process. 
 
 
 # Step 5
